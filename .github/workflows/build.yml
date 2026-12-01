@@ -26,7 +26,7 @@ jobs:
         lfs: true
 
     - name: Free disk space
-      uses: jlumbroso/free-disk-space@v1.3.1
+      uses: jlumbroso/free-disk-space@v2.0.0
       with:
         large-packages: true
         tool-cache: true
@@ -109,7 +109,7 @@ jobs:
         lfs: true
 
     - name: Free disk space
-      uses: jlumbroso/free-disk-space@v1.3.1
+      uses: jlumbroso/free-disk-space@v2.0.0
       with:
         large-packages: true
         tool-cache: true
